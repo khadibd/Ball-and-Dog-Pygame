@@ -27,3 +27,20 @@ This project is perfect for **learning Pygame basics, vector math, and simple AI
 1. Install dependencies:
 ```bash
 pip install pygame
+```
+
+
+---
+
+### 👩‍💻 Author
+
+Eng. Khadija Bouadi
+
+
+### 📧 Contact
+
+For any queries, reach out to:
+
+GitHub: @khadibd
+
+Email: khadibd00@gmail.com
