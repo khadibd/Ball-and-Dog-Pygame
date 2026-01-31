@@ -29,7 +29,6 @@ This project is perfect for **learning Pygame basics, vector math, and simple AI
 pip install pygame
 ```
 
-
 ---
 
 ### 👩‍💻 Author
@@ -44,3 +43,4 @@ For any queries, reach out to:
 GitHub: @khadibd
 
 Email: khadibd00@gmail.com
+
